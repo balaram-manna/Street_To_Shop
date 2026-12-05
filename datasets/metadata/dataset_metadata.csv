@@ -1,0 +1,5 @@
+﻿image_id,image_path,source_dataset,category,subcategory,split,source_url,license,usage_permission
+SAMPLE001,datasets/processed/accessories/sample_cap.jpg,local_sample,accessories,cap,demo,not_applicable,project_created,internal_demo_only
+SAMPLE002,datasets/processed/clothing/sample_shirt.jpg,local_sample,clothing,shirt,demo,not_applicable,project_created,internal_demo_only
+SAMPLE003,datasets/processed/footwear/sample_shoes.jpg,local_sample,footwear,shoes,demo,not_applicable,project_created,internal_demo_only
+SAMPLE004,datasets/processed/jewellery/sample_necklace.jpg,local_sample,jewellery,necklace,demo,not_applicable,project_created,internal_demo_only

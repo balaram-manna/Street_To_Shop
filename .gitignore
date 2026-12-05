@@ -1,0 +1,62 @@
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python and ML temporary files
+.ipynb_checkpoints/
+*.log
+*.tmp
+
+# Model weights and large generated files
+*.h5
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Dataset files
+datasets/raw/*
+datasets/processed/*
+!datasets/raw/.gitkeep
+!datasets/processed/.gitkeep
+
+# Build outputs
+frontend/dist/
+dist/
+build/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated ML embeddings and databases
+*.npz
+ml/embeddings/*
+!ml/embeddings/.gitkeep
+
+# Model cache and downloaded weights
+.cache/
+huggingface/
+
+# Additional serialized ML models and checkpoints
+*.pkl
+*.pickle
+*.joblib
+*.ckpt
+*.bin
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
