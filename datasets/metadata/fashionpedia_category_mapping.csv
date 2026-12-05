@@ -1,0 +1,47 @@
+category_id,category_name,supercategory,level,project_category,retrieval_eligible,mapping_reason
+0,"shirt, blouse",upperbody,2,clothing,True,Standalone clothing category
+1,"top, t-shirt, sweatshirt",upperbody,2,clothing,True,Standalone clothing category
+2,sweater,upperbody,2,clothing,True,Standalone clothing category
+3,cardigan,upperbody,2,clothing,True,Standalone clothing category
+4,jacket,upperbody,2,clothing,True,Standalone clothing category
+5,vest,upperbody,2,clothing,True,Standalone clothing category
+6,pants,lowerbody,2,clothing,True,Standalone clothing category
+7,shorts,lowerbody,2,clothing,True,Standalone clothing category
+8,skirt,lowerbody,2,clothing,True,Standalone clothing category
+9,coat,wholebody,2,clothing,True,Standalone clothing category
+10,dress,wholebody,2,clothing,True,Standalone clothing category
+11,jumpsuit,wholebody,2,clothing,True,Standalone clothing category
+12,cape,wholebody,2,clothing,True,Standalone clothing category
+13,glasses,head,2,accessories,True,Standalone wearable accessory category
+14,hat,head,2,accessories,True,Standalone wearable accessory category
+15,"headband, head covering, hair accessory",head,2,accessories,True,Standalone wearable accessory category
+16,tie,neck,2,accessories,True,Standalone wearable accessory category
+17,glove,arms and hands,2,accessories,True,Standalone wearable accessory category
+18,watch,arms and hands,2,accessories,True,Standalone wearable accessory category
+19,belt,waist,2,accessories,True,Standalone wearable accessory category
+20,leg warmer,legs and feet,2,footwear,True,Standalone footwear or legwear category
+21,"tights, stockings",legs and feet,2,footwear,True,Standalone footwear or legwear category
+22,sock,legs and feet,2,footwear,True,Standalone footwear or legwear category
+23,shoe,legs and feet,2,footwear,True,Standalone footwear or legwear category
+24,"bag, wallet",others,2,accessories,True,Standalone wearable accessory category
+25,scarf,others,2,accessories,True,Standalone wearable accessory category
+26,umbrella,others,2,accessories,True,Standalone wearable accessory category
+27,hood,garment parts,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+28,collar,garment parts,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+29,lapel,garment parts,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+30,epaulette,garment parts,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+31,sleeve,garment parts,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+32,pocket,garment parts,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+33,neckline,garment parts,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+34,buckle,closures,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+35,zipper,closures,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+36,applique,decorations,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+37,bead,decorations,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+38,bow,decorations,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+39,flower,decorations,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+40,fringe,decorations,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+41,ribbon,decorations,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+42,rivet,decorations,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+43,ruffle,decorations,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+44,sequin,decorations,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
+45,tassel,decorations,2,exclude_from_standalone_retrieval,False,"Garment component, closure or decorative detail"
