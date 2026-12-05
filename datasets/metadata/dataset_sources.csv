@@ -1,0 +1,3 @@
+dataset_name,official_source,license_or_agreement,permitted_usage,access_status,notes
+DeepFashion2,https://github.com/switchablenorms/DeepFashion2,"Non-commercial research access agreement","Academic non-commercial research only; no redistribution or public exposure of dataset images","Access request follow-up sent; awaiting response","Wait for access approval before downloading or using the dataset"
+Fashionpedia,https://fashionpedia.github.io/home/index.html,"Annotations and ontology: CC BY 4.0; images: original source terms apply","Use annotations and ontology with attribution; verify image permissions separately","Not downloaded; license review required","CC BY 4.0 does not automatically apply to the images"
