@@ -1,0 +1,13 @@
+source_dataset,source_category,project_category,mapping_status,notes
+Fashionpedia,shirt blouse,clothing,proposed,Clothing item
+Fashionpedia,top t-shirt sweatshirt,clothing,proposed,Clothing item
+Fashionpedia,sweater cardigan jacket vest,clothing,proposed,Clothing item
+Fashionpedia,pants shorts skirt coat dress jumpsuit cape,clothing,proposed,Clothing item
+Fashionpedia,shoe,footwear,proposed,Footwear item
+Fashionpedia,sock tights stockings leg warmer,footwear,proposed,Footwear and legwear
+Fashionpedia,glasses hat headband hair accessory,accessories,proposed,Headwear and eyewear
+Fashionpedia,tie glove watch belt,accessories,proposed,Wearable accessories
+Fashionpedia,bag wallet scarf umbrella,accessories,proposed,Other accessories
+Fashionpedia,collar lapel sleeve pocket neckline zipper buckle,exclude_from_item_retrieval,review,Apparel parts rather than standalone products
+Fashionpedia,bead bow flower fringe ribbon rivet ruffle sequin tassel,exclude_from_item_retrieval,review,Decorative apparel elements; not automatically jewellery
+DeepFashion2,13 garment categories,clothing,pending,Verify individual category labels after dataset access
